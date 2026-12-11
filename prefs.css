@@ -1,0 +1,90 @@
+.zhd-root {
+  padding: 8px 4px 20px 4px;
+  max-width: 640px;
+  font-size: 13px;
+}
+.zhd-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.zhd-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+.zhd-badge {
+  font-size: 11px;
+  padding: 1px 6px;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 10px;
+  opacity: 0.7;
+}
+.zhd-group {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin-bottom: 10px;
+}
+.zhd-legend {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 2px 0 6px 0;
+}
+.zhd-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.12);
+}
+.zhd-key {
+  min-width: 72px;
+  opacity: 0.8;
+}
+.zhd-val {
+  flex: 1;
+}
+.zhd-mono {
+  font-family: monospace;
+  font-size: 12px;
+}
+.zhd-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #999;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+.zhd-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 4px;
+}
+.zhd-btn {
+  font-size: 13px;
+  padding: 6px 13px;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 5px;
+  background: rgba(128, 128, 128, 0.08);
+  cursor: pointer;
+}
+.zhd-btn:hover { background: rgba(128, 128, 128, 0.18); }
+.zhd-btn-primary {
+  background: #2d7ff9;
+  color: #fff;
+  border-color: #2d7ff9;
+}
+.zhd-btn-primary:hover { background: #1c6ae0; }
+.zhd-hint {
+  display: none;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  background: rgba(45, 127, 249, 0.12);
+  font-size: 13px;
+}
+.zhd-hint[data-show="1"] { display: block; }
