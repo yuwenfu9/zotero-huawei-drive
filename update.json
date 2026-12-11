@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "zotero-huawei-drive@yuwenfu": {
+      "updates": [
+        {
+          "version": "0.6.0",
+          "targetApplications": [
+            {
+              "id": "zotero",
+              "minVersion": "9.0",
+              "maxVersion": "11.*"
+            }
+          ],
+          "location": "https://github.com/yuwenfu9/zotero-huawei-drive/releases/download/v0.6.0/zotero-huawei-drive-0.6.0.xpi"
+        }
+      ]
+    }
+  }
+}
