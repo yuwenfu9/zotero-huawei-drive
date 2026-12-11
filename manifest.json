@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero 华为云盘同步",
+  "version": "0.6.0",
+  "description": "用你自己的华为云盘同步 Zotero 附件：一键授权、自动配置 WebDAV、维护可检索目录。",
+  "author": "yuwenfu9",
+  "icons": {
+    "48": "icons/icon@0.5x.png",
+    "96": "icons/icon.png"
+  },
+  "applications": {
+    "zotero": {
+      "id": "zotero-huawei-drive@yuwenfu",
+      "update_url": "https://raw.githubusercontent.com/yuwenfu9/zotero-huawei-drive/main/update.json",
+      "strict_min_version": "9.0",
+      "strict_max_version": "11.*.*"
+    }
+  }
+}
