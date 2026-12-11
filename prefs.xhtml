@@ -1,0 +1,53 @@
+<vbox>
+
+  <groupbox>
+    <label><html:h2>账户</html:h2></label>
+    <hbox align="center">
+      <label id="zhd-status" value="尚未连接华为云盘" />
+    </hbox>
+    <hbox>
+      <button id="zhd-connect" label="连接华为云盘" oncommand="Zotero.HuaweiDrive.onConnect(event);" />
+      <button id="zhd-disconnect" label="断开" disabled="true" oncommand="Zotero.HuaweiDrive.onDisconnect(event);" />
+    </hbox>
+  </groupbox>
+
+  <groupbox>
+    <label><html:h2>同步</html:h2></label>
+    <hbox align="center">
+      <label id="zhd-sync-status" value="自动同步由 Zotero 控制，附件按需下载" />
+    </hbox>
+    <hbox>
+      <button id="zhd-test" label="测试连接" oncommand="Zotero.HuaweiDrive.onTest();" />
+      <button id="zhd-verify" label="验证同步" oncommand="Zotero.HuaweiDrive.onVerify();" />
+    </hbox>
+  </groupbox>
+
+  <groupbox>
+    <label><html:h2>目录</html:h2></label>
+    <hbox>
+      <button id="zhd-rebuild" label="重建目录" oncommand="Zotero.HuaweiDrive.onRebuild();" />
+      <button id="zhd-full" label="立即同步" oncommand="Zotero.HuaweiDrive.onSyncNow();" />
+    </hbox>
+  </groupbox>
+
+  <groupbox>
+    <label><html:h2>高级（可选）</html:h2></label>
+    <label>留空则使用内置共享凭据；填自己的可避开共享限流。需在华为开发者后台建 Web 应用，回调地址填 http://127.0.0.1:53682/</label>
+    <grid>
+      <columns><column/><column/><column/><column/></columns>
+      <rows>
+        <row>
+          <label value="Client ID" control="zhd-client-id" />
+          <textbox id="zhd-client-id" flex="1" />
+          <label value="Client Secret" control="zhd-client-secret" />
+          <textbox id="zhd-client-secret" flex="1" type="password" />
+        </row>
+      </rows>
+    </grid>
+    <hbox>
+      <button id="zhd-save-creds" label="保存凭据" oncommand="Zotero.HuaweiDrive.onSaveCreds();" />
+      <label id="zhd-cred-status" value="" />
+    </hbox>
+  </groupbox>
+
+</vbox>
