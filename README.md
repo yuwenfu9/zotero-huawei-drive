@@ -1,5 +1,7 @@
 # Zotero 华为云盘同步
 
+[![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/)
+
 把华为云盘变成 Zotero 的 WebDAV 后端，用你自己的云盘会员同步 Zotero 附件，不用买坚果云或 Zotero Storage。
 
 ## 它能做什么
